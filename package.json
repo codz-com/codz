@@ -1,0 +1,39 @@
+{
+  "name": "codz",
+  "version": "0.1.0",
+  "description": "Official CLI for Codz — inspect local coding agents on macOS, query the Codz REST API & zero-auth sandbox, and launch the local MCP server.",
+  "type": "module",
+  "bin": {
+    "codz": "./bin/codz.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "codz",
+    "cli",
+    "ai",
+    "coding-agents",
+    "mcp",
+    "claude-code",
+    "codex"
+  ],
+  "author": "Codz <can@codz.com>",
+  "license": "MIT",
+  "homepage": "https://codz.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codz-com/codz.git"
+  },
+  "bugs": {
+    "url": "https://github.com/codz-com/codz/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
