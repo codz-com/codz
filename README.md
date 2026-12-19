@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://codz.com/cli">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codz-com/codz/main/.github/assets/readme-dark.webp">
+      <img src="https://raw.githubusercontent.com/codz-com/codz/main/.github/assets/readme-light.webp" width="880" alt="A keycap with the Codz mark on top and “codz” printed on its front.">
+    </picture>
+  </a>
+</p>
+
 # Codz CLI (`codz`)
 
 Official command-line interface for [Codz](https://codz.com) — query the zero-auth API sandbox, call the Codz REST API, search documentation, and control local coding agents on macOS.
